@@ -1,7 +1,7 @@
 import { FileText, CreditCard, MessageCircle, TrendingUp } from 'lucide-react';
-import { DEVELOPMENTS, STATUS_CONFIG } from './data/developments';
-import DevelopmentCard from './components/DevelopmentCard';
-import TerrenosForm from '@/app/components/TerrenosForm';
+import { DEVELOPMENTS, STATUS_CONFIG } from '@/data/developments';
+import DevelopmentCard from '@/components/DevelopmentCard';
+import TerrenosForm from '@/components/TerrenosForm';
 
 export default function TerrenosCatalogo() {
   const totalLots = DEVELOPMENTS.reduce((s, d) => s + d.lots.length, 0);
@@ -104,7 +104,6 @@ export default function TerrenosCatalogo() {
           overflow: 'hidden',
         }}
       >
-        {/* Background grid */}
         <div
           style={{
             position: 'absolute',
@@ -114,7 +113,6 @@ export default function TerrenosCatalogo() {
             backgroundSize: '40px 40px',
           }}
         />
-        {/* Radial glow — verde */}
         <div
           style={{
             position: 'absolute',
@@ -127,7 +125,6 @@ export default function TerrenosCatalogo() {
             background: 'radial-gradient(ellipse, rgba(74,140,90,0.13) 0%, transparent 70%)',
           }}
         />
-        {/* Radial glow — marrón */}
         <div
           style={{
             position: 'absolute',
@@ -179,7 +176,6 @@ export default function TerrenosCatalogo() {
             Escrituración inmediata, financiamiento disponible.
           </p>
 
-          {/* Stats row */}
           <div
             style={{
               display: 'inline-flex',
@@ -229,7 +225,6 @@ export default function TerrenosCatalogo() {
             alignItems: 'flex-start',
           }}
         >
-          {/* Left: description + stats + CTA */}
           <div style={{ flex: '1 1 300px' }}>
             <p
               style={{
@@ -270,7 +265,6 @@ export default function TerrenosCatalogo() {
               escritura.
             </p>
 
-            {/* Trust numbers */}
             <div style={{ display: 'flex', gap: 32, marginBottom: 36, flexWrap: 'wrap' }}>
               {[
                 { value: '10+', label: 'Años de experiencia', color: '#72b890' },
@@ -288,7 +282,6 @@ export default function TerrenosCatalogo() {
               ))}
             </div>
 
-            {/* WhatsApp CTA */}
             <a
               href="https://wa.me/525660012374?text=Hola%2C%20me%20interesa%20conocer%20m%C3%A1s%20sobre%20sus%20terrenos."
               target="_blank"
@@ -314,7 +307,6 @@ export default function TerrenosCatalogo() {
             </a>
           </div>
 
-          {/* Right: value pillars */}
           <div
             style={{
               flex: '1 1 360px',
@@ -432,7 +424,6 @@ export default function TerrenosCatalogo() {
           overflow: 'hidden',
         }}
       >
-        {/* Ambient glow */}
         <div
           style={{
             position: 'absolute',
@@ -457,7 +448,6 @@ export default function TerrenosCatalogo() {
         />
 
         <div style={{ maxWidth: 1100, margin: '0 auto', position: 'relative' }}>
-          {/* Section header */}
           <div style={{ textAlign: 'center', marginBottom: 52 }}>
             <p
               style={{
@@ -507,7 +497,6 @@ export default function TerrenosCatalogo() {
             </p>
           </div>
 
-          {/* Form — max width centrado */}
           <div style={{ maxWidth: 720, margin: '0 auto' }}>
             <TerrenosForm />
           </div>

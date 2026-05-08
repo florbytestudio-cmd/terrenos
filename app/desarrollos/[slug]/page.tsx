@@ -2,8 +2,8 @@ import { Suspense } from 'react';
 import { notFound } from 'next/navigation';
 import Link from 'next/link';
 import { ChevronLeft, MapPin, Building2 } from 'lucide-react';
-import { DEVELOPMENTS } from '@/app/terrenos/data/developments';
-import InteractiveMap from '@/app/terrenos/components/InteractiveMap';
+import { DEVELOPMENTS } from '@/data/developments';
+import InteractiveMap from '@/components/InteractiveMap';
 import MapSkeleton from './loading';
 
 async function DetailContent({ params }: { params: Promise<{ slug: string }> }) {
@@ -27,7 +27,7 @@ async function DetailContent({ params }: { params: Promise<{ slug: string }> }) 
       >
         <div style={{ display: 'flex', alignItems: 'center', gap: 16 }}>
           <Link
-            href="/terrenos"
+            href="/"
             style={{
               display: 'flex',
               alignItems: 'center',

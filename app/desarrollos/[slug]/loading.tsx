@@ -1,8 +1,13 @@
 export default function MapSkeleton() {
   return (
     <div
-      className="flex flex-col h-full"
-      style={{ backgroundColor: '#0d1b2e', height: '100vh', overflow: 'hidden' }}
+      style={{
+        display: 'flex',
+        flexDirection: 'column',
+        backgroundColor: '#0d1b2e',
+        height: '100vh',
+        overflow: 'hidden',
+      }}
     >
       <div
         style={{
@@ -34,8 +39,9 @@ export default function MapSkeleton() {
       </div>
 
       <div
-        className="flex-1 relative"
         style={{
+          flex: 1,
+          position: 'relative',
           backgroundColor: '#F5F5F0',
           backgroundImage: 'linear-gradient(rgba(26,58,92,0.04) 1px, transparent 1px), linear-gradient(90deg, rgba(26,58,92,0.04) 1px, transparent 1px)',
           backgroundSize: '22px 22px',

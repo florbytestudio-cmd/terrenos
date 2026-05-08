@@ -46,7 +46,7 @@ export default function DevelopmentCard({ development: dev, index }: Props) {
   async function handleClick() {
     setIsExiting(true);
     await new Promise((r) => setTimeout(r, 220));
-    router.push(`/terrenos/desarrollos/${dev.slug}`);
+    router.push(`/desarrollos/${dev.slug}`);
   }
 
   return (
